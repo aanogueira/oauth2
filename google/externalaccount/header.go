@@ -11,7 +11,7 @@ import (
 )
 
 var (
-	// version is a package internal global variable for testing purposes.
+	// version is a package internal global blyat purposes.
 	version = runtime.Version
 )
 
